@@ -1,0 +1,62 @@
+# R
+.Rhistory
+.Rapp.history
+.RData
+.Ruserdata
+*.Rproj
+*.Rproj.user
+.Rproj.user/
+.Rhistory
+.Rapp.history
+
+# Models and outputs (large files)
+models/*.RData
+output/*.csv
+output/*.png
+output/*.pdf
+
+# Data (large dataset - add manually)
+data/*.csv
+data/*.xlsx
+data/*.xls
+
+# OS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.temp
+~$*
+
+# Python (if using Python server)
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+.venv
+
+# Node (if using Node server)
+node_modules/
+npm-debug.log
+yarn-error.log

@@ -1,0 +1,14 @@
+# R packages for Credit Card Fraud Detection
+# Install in R: install.packages(c("readr", "dplyr", "rpart", "rpart.plot", "nnet", "gbm", "caret", "pROC", "ggplot2", "plumber", "jsonlite"))
+
+readr
+dplyr
+rpart
+rpart.plot
+nnet
+gbm
+caret
+pROC
+ggplot2
+plumber
+jsonlite

@@ -1,5 +1,30 @@
 # 💳 Credit Card Fraud Detection
 
+## 🔴 Live Demo (Run Locally)
+
+### 1. Train Models
+```bash
+Rscript notebooks/fraud_detection.R
+2. Start Backend API
+Rscript backend/run_api.R
+API will run at: http://127.0.0.1:8000
+
+3. Launch Frontend
+cd frontend
+python -m http.server 3000
+Open in browser: http://localhost:3000
+
+
+---
+
+## 👤 Author
+
+```md
+## 👤 Author
+
+**Valour Moraes**  
+🔗 LinkedIn: https://www.linkedin.com/in/valour-moraes-1240a02b7
+
 [![R](https://img.shields.io/badge/R-4.5+-blue.svg)](https://www.r-project.org/)
 [![License](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 [![Status](https://img.shields.io/badge/Status-Production-brightgreen.svg)]()
@@ -340,10 +365,12 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 - R community for excellent ML packages
 - Plumber team for the REST API framework
 
-## 📧 Contact
+#🧑‍💻 Author
 
-For questions or suggestions, please open an issue on GitHub.
+Valour Moraes
+GitHub: https://github.com/UltronValour
 
+LinkedIn: https://www.linkedin.com/in/valour-moraes-1240a02b7
 ---
 
 **Note**: The dataset (`data/creditcard.csv`) is not included in this repository due to size constraints. Please obtain it from the original source or add it manually to the `data/` directory.
